@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">7MinutesWorkout</string>
+    <string name="image">Image</string>
+    <string name="str_start">START</string>
+    <string name="get_ready">GET READY FOR</string>
+    <string name="Exercise_name">EXERCISE NAME</string>
+    <string name="rest_time">10</string>
+    <string name="exercise_time">30</string>
+    <string name="ExerciseImage">ExerciseImage</string>
+    <string name="upcoming_exercise">UPCOMING EXERCISE :</string>
+    <string name="end">END</string>
+    <string name="weight_in_kg">WEIGHT (in kg)</string>
+    <string name="height_in_cm">HEIGHT (in cm)</string>
+    <string name="your_bmi">YOUR BMI</string>
+    <string name="calculate">CALCULATE</string>
+    <string name="metric_units">METRIC UNITS</string>
+    <string name="us_units">US UNITS</string>
+    <string name="inches">Inches</string>
+    <string name="feet">Feet</string>
+    <string name="bmi">BMI</string>
+    <string name="calculator">Calculator</string>
+    <string name="history">History</string>
+
+
+</resources>
